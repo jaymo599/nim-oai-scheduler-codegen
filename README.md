@@ -4,7 +4,7 @@
 
 This is an experience report + how-to. It documents *what worked*, *why NIM made it practical*, and the *exact pipeline* so others can reproduce the approach on their own RAN testbeds. Contributions, questions, and issues are welcome.
 
-![Architecture](docs/연동구조도.png)
+![Architecture](docs/architecture.png)
 
 ---
 
